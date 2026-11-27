@@ -1,0 +1,2 @@
+[functions.work-livekit-token]
+verify_jwt = true
